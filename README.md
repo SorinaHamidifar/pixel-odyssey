@@ -1,5 +1,5 @@
 # art_tech_playground.py
-# A creative journey: coding experiments + pixel-perfect designs + playful prototypes # Clock for controlling frame rate
+# A creative journey: coding experiments + pixel-perfect designs + playful prototypes # Clock for controlling frame 
 import pygame
 import random
 import math
